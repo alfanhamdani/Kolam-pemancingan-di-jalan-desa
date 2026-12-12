@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Kolam Pemancingan di Jalan Desa</title>
+<meta name="claude:search" content="Video animasi kartun 2D bergerak berisi lima adegan dari teks anekdot untuk pelajaran Bahasa Indonesia SMK. Ada narator, suara tokoh, subtitle, musik latar, dan tombol mulai, pause, ulangi. Mirip film pendek kartun edukasi.">
+<style>
+:root{--bg:#f4f1ea;--fg:#222;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1d1f;--fg:#eee}}
+:root[data-theme="dark"]{--bg:#1b1d1f;--fg:#eee}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:12px;gap:12px}
+h1{font-size:clamp(16px,3vw,24px);margin:4px 0 0;text-align:center}
+#st{position:relative;width:min(100%,960px);aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000}
+svg{width:100%;height:100%;display:block}
+#sub{position:absolute;left:4%;right:4%;bottom:3%;text-align:center;font-size:clamp(12px,2.3vw,23px);font-weight:600;color:#fff;background:rgba(0,0,0,.68);padding:.35em .8em;border-radius:8px;line-height:1.3;opacity:0;transition:opacity .2s}
+#bd{position:absolute;top:2%;left:2%;background:rgba(0,0,0,.55);color:#fff;font-size:clamp(10px,1.6vw,15px);padding:.2em .7em;border-radius:20px}
+#cap{position:absolute;top:30%;left:0;right:0;text-align:center;font-size:clamp(20px,5vw,48px);font-weight:800;color:#fff;text-shadow:0 3px 8px #000;background:rgba(0,0,0,.45);padding:.2em 0;opacity:0;transition:opacity .8s}
+#ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);color:#fff;font-size:clamp(14px,3vw,28px);font-weight:700;text-align:center;padding:1em;transition:opacity .4s}
+.bt{display:flex;gap:10px}
+button{font:700 16px inherit;font-family:inherit;padding:.6em 1.4em;border:0;border-radius:10px;cursor:pointer;color:#fff}
+#b1{background:#2a9d4a}#b2{background:#e08a1e}#b3{background:#3a6fd8}button:disabled{opacity:.45;cursor:default}
+.o{transition:opacity .6s}
+.ch.talk{animation:nod .45s infinite alternate}
+.op,.bk{display:none}.ch.talk .op,.ch.wow .op{display:block;transform-box:fill-box;transform-origin:center}
+.ch.talk .op{animation:mo .22s infinite alternate}.ch.talk .sm,.ch.talk .sd,.ch.wow .sm{display:none}
+.ch.sad .sm{display:none}.ch:not(.sad) .sd{display:none}
+.ch.wow .br{transform:translateY(-3px)}.ch.wow .ey{transform-box:fill-box;transform-origin:center;transform:scale(1.7)}
+.ch.walk{animation:wk .35s infinite alternate}
+.ch.walk .lg1,.ch.walk .lg2{transform-box:fill-box;transform-origin:top center}
+.ch.walk .lg1{animation:sw .35s infinite alternate}.ch.walk .lg2{animation:sw .35s infinite alternate-reverse}
+.ch.scratch .arm{animation:sc .3s infinite alternate}
+.ch.book .arm{transform:rotate(-75deg);animation:wr .2s infinite alternate}.ch.book .bk{display:block}
+.rod{animation:rb 1.4s ease-in-out infinite alternate}.ch.sad .rod{animation:none;transform:rotate(28deg)}.ch.norod .rod{display:none}
+.pd{fill:#5e4128;transition:fill 2s,opacity 2s}.wet .pd{fill:#b07a42}
+.rp{fill:none;stroke:#f1dcb8;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center}.wet .rp{animation:rp 1.8s infinite}
+.fixed .pd,.fixed .rp{opacity:0;animation:none}
+.road{fill:#8c8c8c;transition:fill 3s}.fixed .road{fill:#45454b}
+.rain{opacity:0;transition:opacity 1s}.raining .rain{opacity:1}.dim{opacity:0;transition:opacity 1s}.raining .dim{opacity:.4}
+.dr{animation:dr .8s linear infinite}
+.cl{animation:drift 30s ease-in-out infinite alternate}
+.go .wh{transform-box:fill-box;transform-origin:center;animation:spin .4s linear infinite}
+.laugh .dv{animation:sh .09s infinite alternate}
+.smk{animation:smk 1.5s linear infinite;opacity:0}
+@keyframes mo{from{transform:scaleY(.3)}to{transform:scaleY(1.2)}}
+@keyframes nod{to{transform:translateY(-1.5px)}}
+@keyframes wk{to{transform:translateY(-3px)}}
+@keyframes sw{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+@keyframes sc{from{transform:rotate(130deg)}to{transform:rotate(155deg)}}
+@keyframes wr{from{transform:rotate(-70deg)}to{transform:rotate(-88deg)}}
+@keyframes rb{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes rp{from{transform:scale(.2);opacity:.9}to{transform:scale(1);opacity:0}}
+@keyframes dr{from{transform:translateY(-40px)}to{transform:translateY(330px)}}
+@keyframes drift{to{transform:translateX(90px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sh{to{transform:translateY(2.5px)}}
+@keyframes smk{0%{opacity:.7;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(14px,-40px) scale(1.6)}}
+</style></head><body>
+<h1>Kolam Pemancingan di Jalan Desa</h1>
+<div id="st"><svg id="sv" viewBox="0 0 800 450"></svg><div id="bd">Adegan 1</div><div id="cap"></div><div id="sub"></div><div id="ov">Tekan MULAI untuk menonton<br><small>Gunakan Google Chrome, volume dinyalakan</small></div></div>
+<div class="bt"><button id="b1">MULAI</button><button id="b2" disabled>PAUSE</button><button id="b3">ULANGI</button></div>
+<script>
+const $=id=>document.getElementById(id);
+function P(id,x,y,o){const s=o.sit?25:0,hy=-90+s,sk=o.skin;
+const legs=o.sit?`<rect x="0" y="-12" width="30" height="10" rx="4" fill="${o.pants}"/><ellipse class="shoe" cx="33" cy="-7" rx="5" ry="6" fill="#222"/>`
+:`<g class="lg1"><rect x="-11" y="-38" width="9" height="36" rx="3" fill="${o.pants}"/><ellipse cx="-6" cy="-2" rx="8" ry="4" fill="#1b1b1b"/></g><g class="lg2"><rect x="2" y="-38" width="9" height="36" rx="3" fill="${o.pants}"/><ellipse cx="7" cy="-2" rx="8" ry="4" fill="#1b1b1b"/></g>`;
+const rod=o.re!=null?`<g transform="translate(19,${-43+s})"><g class="rod"><line x2="42" y2="-55" stroke="#8b5a2b" stroke-width="2.5"/><line x1="42" y1="-55" x2="42" y2="${o.re}" stroke="#fff" stroke-width=".8"/><circle cx="42" cy="${o.re}" r="3" fill="#e63946"/></g></g>`:'';
+return `<g id="${id}" class="o" style="opacity:0;transform:translate(${x}px,${y}px)"><g class="fl" style="transform:scaleX(${o.flip?-1:1})"><g class="ch">${legs}<rect x="-15" y="${-76+s}" width="30" height="42" rx="7" fill="${o.shirt}"/>${o.tie?`<path d="M0 ${-74+s}l-4 8 4 14 4-14z" fill="${o.tie}"/>`:''}<rect x="-22" y="${-74+s}" width="7" height="28" rx="3" fill="${o.shirt}"/><g transform="translate(19,${-72+s})"><g class="arm"><rect x="-3.5" width="7" height="28" rx="3" fill="${o.shirt}"/><circle cy="29" r="4" fill="${sk}"/><rect class="bk" x="-2" y="22" width="12" height="9" fill="#fff" stroke="#555"/></g></g>${rod}<circle cy="${hy}" r="14" fill="${sk}"/><path d="M-14 ${hy}A14 14 0 0 1 14 ${hy}Z" fill="${o.hair||'#222'}"/>${o.hat?`<rect x="-13" y="${hy-17}" width="26" height="10" rx="3" fill="${o.hat}"/>`:''}<circle class="ey" cx="-5" cy="${hy+1}" r="1.8" fill="#222"/><circle class="ey" cx="5" cy="${hy+1}" r="1.8" fill="#222"/><path class="br" d="M-8 ${hy-4}h6M2 ${hy-4}h6" stroke="#222" stroke-width="1.3"/><circle cx="-9" cy="${hy+6}" r="2.5" fill="#f08080" opacity=".5"/><circle cx="9" cy="${hy+6}" r="2.5" fill="#f08080" opacity=".5"/><path class="sm" d="M-4 ${hy+6}Q0 ${hy+10} 4 ${hy+6}" stroke="#5a2a1a" fill="none" stroke-width="1.3"/><path class="sd" d="M-4 ${hy+9}Q0 ${hy+5} 4 ${hy+9}" stroke="#5a2a1a" fill="none" stroke-width="1.3"/><ellipse class="op" cy="${hy+7}" rx="3.5" ry="2.5" fill="#7a2230"/></g></g></g>`}
+function wheel(x){return `<g class="wh"><circle cx="${x}" cy="-9" r="10" fill="#222"/><circle cx="${x}" cy="-9" r="4" fill="#bbb"/><line x1="${x-9}" y1="-9" x2="${x+9}" y2="-9" stroke="#bbb" stroke-width="2"/></g>`}
+function build(){let r='';for(let i=0;i<45;i++)r+=`<line class="dr" x1="${Math.random()*800|0}" y1="0" x2="${(Math.random()*800|0)}" y2="12" style="animation-delay:-${Math.random().toFixed(2)}s" stroke="#cfe3ff" stroke-width="1.3"/>`;
+r=r.replace(/x1="(\d+)" y1="0" x2="\d+"/g,(m,a)=>`x1="${a}" y1="0" x2="${a-3}"`);
+let pd='';[[190,326,55,12],[430,327,85,14],[590,321,38,9],[40,321,40,9]].forEach(p=>pd+=`<ellipse class="pd" cx="${p[0]}" cy="${p[1]}" rx="${p[2]}" ry="${p[3]}"/><ellipse class="rp" cx="${p[0]}" cy="${p[1]}" rx="${p[2]}" ry="${p[3]}"/>`);
+$('sv').setAttribute('class','');
+$('sv').innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fc2f2"/><stop offset="1" stop-color="#dff3ff"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="90" cy="70" r="30" fill="#ffd84d"/><circle cx="90" cy="70" r="42" fill="#ffd84d" opacity=".3"/>
+<g class="cl" fill="#fff"><ellipse cx="260" cy="60" rx="45" ry="16"/><ellipse cx="290" cy="50" rx="30" ry="14"/><ellipse cx="520" cy="90" rx="40" ry="14"/><ellipse cx="545" cy="80" rx="26" ry="12"/></g>
+<path d="M0 190Q120 110 260 175T520 165T800 180V270H0Z" fill="#7cc36b"/><path d="M0 215Q200 160 400 205T800 200V270H0Z" fill="#5fb05a"/><rect y="215" width="800" height="240" fill="#6dbb4f"/>
+<g><rect x="52" y="190" width="10" height="70" fill="#7a4a24"/><circle cx="57" cy="178" r="30" fill="#3f9a45"/><rect x="560" y="200" width="9" height="60" fill="#7a4a24"/><circle cx="564" cy="190" r="26" fill="#3f9a45"/></g>
+<g><rect x="620" y="140" width="170" height="122" fill="#f2d9a0"/><polygon points="610,142 705,100 800,142" fill="#b5483a"/><rect x="640" y="146" width="130" height="18" rx="3" fill="#1f5fa8"/><text x="705" y="159" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">SMK TUNAS KARYA</text><rect x="635" y="180" width="26" height="28" fill="#8ecae6"/><rect x="745" y="180" width="26" height="28" fill="#8ecae6"/><rect x="690" y="205" width="30" height="57" fill="#7a4a24"/></g>
+<rect y="256" width="800" height="7" fill="#b9a27a"/><rect class="road" y="262" width="800" height="108" /><rect y="368" width="800" height="5" fill="#b9a27a"/>
+<g id="pds">${pd}</g>
+<g id="sg" class="o" style="opacity:0;transform:translate(0px,-220px)"><rect x="281" y="222" width="8" height="100" fill="#6b4423"/><rect x="190" y="165" width="190" height="58" rx="6" fill="#8b5a2b" stroke="#5a3a1a" stroke-width="3"/><text x="285" y="188" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle" font-family="Arial">KOLAM PEMANCINGAN UMUM.</text><text x="285" y="213" font-size="19" font-weight="800" fill="#ffd84d" text-anchor="middle" font-family="Arial">GRATIS!</text></g>
+${P('k1',345,352,{sit:1,skin:'#c68b59',shirt:'#e76f51',pants:'#264653',re:-8})}${P('k2',395,352,{sit:1,skin:'#a9744a',shirt:'#2a9d8f',pants:'#444',re:-8})}${P('k3',445,352,{sit:1,skin:'#d9a066',shirt:'#f4a261',pants:'#3d405b',re:-8})}
+${P('stu',548,355,{skin:'#d9a066',shirt:'#fff',pants:'#8d99ae',tie:'#1f4e9c',flip:1,re:14})}
+<g id="car" style="transform:translate(-240px,360px)"><g class="dv"><rect x="0" y="-34" width="140" height="26" rx="8" fill="#f5f5f5"/><rect x="0" y="-20" width="140" height="6" fill="#2a9d4a"/><path d="M28-34L45-58H100L120-34Z" fill="#f5f5f5"/><path d="M40-36L51-54H72V-36ZM78-36V-54H98L110-36Z" fill="#9fd0ee"/><g id="offH"><circle cx="58" cy="-45" r="6" fill="#c68b59"/><rect x="53" y="-53" width="10" height="4" fill="#111"/></g><circle cx="96" cy="-45" r="6" fill="#b87b4d"/><rect x="90" y="-54" width="12" height="5" rx="2" fill="#1f4e9c"/></g>${wheel(30)}${wheel(110)}</g>
+${P('off',105,355,{skin:'#c68b59',shirt:'#c9a24a',pants:'#3a3a3a',hat:'#111',tie:'#6b4f10'})}
+<g id="tr" style="transform:translate(900px,360px)"><rect y="-26" width="175" height="12" fill="#333"/><path d="M0-26V-52L14-70H52V-26Z" fill="#d8341f"/><path d="M10-52L18-64H46V-52Z" fill="#9fd0ee"/><rect x="58" y="-66" width="115" height="40" fill="#e0a020"/><rect x="62" y="-72" width="107" height="12" rx="5" fill="#222"/><circle class="smk" cx="100" cy="-76" r="8" fill="#999"/><circle class="smk" style="animation-delay:-.7s" cx="130" cy="-76" r="8" fill="#999"/>${wheel(28)}${wheel(95)}${wheel(145)}</g>
+<rect class="dim" width="800" height="450" fill="#1c2a44"/><g class="rain">${r}</g>`;
+$('car').classList.add('go');$('car').classList.remove('go');$('tr').classList.add('go');}
+/* ===== kontrol ===== */
+let paused=false,gen=0,ac,mg,rainG,engG,engO,noise,running=false,heldAnims=[],ix=0;
+function wait(ms,cb){const g=gen;let e=0;const iv=setInterval(()=>{if(g!==gen){clearInterval(iv);return}if(paused)return;e+=100;if(e>=ms){clearInterval(iv);cb()}},100)}
+function mv(id,x,y,s,ease){const e=$(id);if(s){void e.getBoundingClientRect();e.style.transition=`transform ${s}s ${ease||'linear'}`}else{e.style.transition='none'}e.style.transform=`translate(${x}px,${y}px)`;if(!s)void e.getBoundingClientRect()}
+const show=(id,on)=>$(id).style.opacity=on?1:0;
+const cls=(id,c,on)=>{const e=$(id);(e.querySelector&&e.querySelector('.ch')&&!['car','tr'].includes(id)?e.querySelector('.ch'):e).classList.toggle(c,on)};
+/* ===== audio ===== */
+function aud(){if(ac)return;ac=new(window.AudioContext||window.webkitAudioContext)();mg=ac.createGain();mg.gain.value=.8;mg.connect(ac.destination);
+noise=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+const rs=ac.createBufferSource();rs.buffer=noise;rs.loop=true;const hf=ac.createBiquadFilter();hf.type='highpass';hf.frequency.value=1800;rainG=ac.createGain();rainG.gain.value=0;rs.connect(hf);hf.connect(rainG);rainG.connect(mg);rs.start();
+engO=ac.createOscillator();engO.type='sawtooth';engO.frequency.value=55;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=220;engG=ac.createGain();engG.gain.value=0;engO.connect(lp);lp.connect(engG);engG.connect(mg);engO.start();
+const notes=[262,330,392,330,294,392,440,392];let n=0;
+setInterval(()=>{if(paused||!running)return;const t=ac.currentTime;tone(notes[n%8],t,.4,'triangle',.05);if(n%4==0)tone(131,t,.8,'sine',.06);n++},500);
+setInterval(()=>{if(paused||!running||rainG.gain.value>.01||Math.random()<.5)return;const t=ac.currentTime,f=2800+Math.random()*1200;for(let k=0;k<3;k++)tone(f,t+k*.11,.09,'sine',.03,f+700)},1700)}
+function tone(f,t,dur,type,vol,f2){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(g);g.connect(mg);o.start(t);o.stop(t+dur+.05)}
+const rain=v=>rainG&&rainG.gain.setTargetAtTime(v?.07:0,ac.currentTime,.4);
+const eng=(f,v)=>{if(!engG)return;engO.frequency.setTargetAtTime(f,ac.currentTime,.2);engG.gain.setTargetAtTime(v,ac.currentTime,.3)};
+function laugh(){const t=ac.currentTime;for(let k=0;k<6;k++)tone(210+Math.random()*40,t+k*.13,.1,'sawtooth',.05,150)}
+function plop(){const t=ac.currentTime;tone(650,t,.14,'sine',.12,220)}
+function brake(){const t=ac.currentTime;tone(1000,t,.35,'square',.025,520)}
+/* ===== suara ===== */
+let voices=[];const loadV=()=>{voices=(window.speechSynthesis?speechSynthesis.getVoices():[]).filter(v=>/^id/i.test(v.lang))};if(window.speechSynthesis){loadV();speechSynthesis.onvoiceschanged=loadV}
+const SP={n:{lab:'Narator',col:'#ffd166',p:1,r:.95,id:null},p:{lab:'Pejabat',col:'#8ecae6',p:.55,r:.88,id:'off'},s:{lab:'Siswa',col:'#b7f5a0',p:1.55,r:1,id:'stu'}};
+function say(k,text,cb){const g=gen,S=SP[k];$('sub').innerHTML=`<span style="color:${S.col}">${S.lab}:</span> ${text}`;$('sub').style.opacity=1;if(S.id)cls(S.id,'talk',true);
+let fin=false,el=0;const done=()=>{if(fin||g!==gen)return;fin=true;clearInterval(iv);if(S.id)cls(S.id,'talk',false);cb()};
+const tts=!!window.speechSynthesis;if(tts){const u=new SpeechSynthesisUtterance(text.replace(/[“”]/g,''));u.lang='id-ID';u.pitch=S.p;u.rate=S.r;let v=voices[0];if(voices.length>1){const m=voices.find(x=>/andika|ardi|male|pria|rizki/i.test(x.name)&&!/female/i.test(x.name));if(k=='p'&&m)v=m;else if(k!='p')v=voices.find(x=>x!==m)||voices[0]}if(v)u.voice=v;u.onend=done;speechSynthesis.speak(u)}
+const iv=setInterval(()=>{if(g!==gen){clearInterval(iv);return}if(paused)return;el+=100;if(tts?(el>2200&&!speechSynthesis.speaking&&!speechSynthesis.pending):el>text.length*75+600)done()},100)}
+/* ===== alur cerita ===== */
+const sc=n=>$('bd').textContent='Adegan '+n;
+const steps=[
+{k:'n',t:'Jalan desa menuju SMK Tunas Karya sudah tiga tahun berlubang.',fn(){sc(1)}},
+{k:'n',t:'Setiap musim hujan, lubang-lubang itu berubah menjadi genangan air berwarna cokelat.',fn(){$('sv').classList.add('raining','wet');rain(1)}},
+{k:'n',t:'Suatu pagi, seorang pejabat kecamatan meninjau desa.',fn(){sc(2);$('sv').classList.remove('raining');rain(0);$('car').classList.add('go');eng(55,.07);mv('car',40,360,5.5,'cubic-bezier(.2,.7,.3,1)');wait(5300,()=>{brake();eng(40,0);$('car').classList.remove('go')})}},
+{k:'n',t:'Mobilnya terpaksa berhenti karena di tengah jalan berdiri papan kayu bertuliskan “Kolam Pemancingan Umum. Gratis!”',fn(){show('sg',1);mv('sg',0,0,.9,'cubic-bezier(.3,1.6,.5,1)')}},
+{k:'n',t:'Beberapa anak duduk di pinggir genangan sambil memegang joran bambu.',fn(){['k1','k2','k3','stu'].forEach(i=>show(i,1));plop();wait(2500,plop)}},
+{k:'p',t:'“Lho, kenapa kalian memancing di jalan?”',fn(){sc(3);show('offH',0);$('offH').style.opacity=0;show('off',1);cls('off','walk',true);cls('off','wow',true);mv('off',240,355,1.3);wait(1300,()=>cls('off','walk',false))}},
+{k:'n',t:'tanya pejabat itu.',fn(){}},
+{k:'n',t:'Seorang siswa SMK berseragam lengkap menjawab dengan sopan,',fn(){}},
+{k:'s',t:'“Kami sedang membantu program ketahanan pangan, Pak. Lubangnya sudah sebesar kolam. Siapa tahu tiga tahun lagi ada ikannya.”',fn(){}},
+{k:'n',t:'Sopir pejabat menahan tawa.',fn(){sc(4);cls('car','laugh',true);laugh()}},
+{k:'n',t:'Pejabat itu menggaruk kepalanya, lalu mencatat sesuatu di buku kecilnya.',fn(){cls('off','wow',false);cls('off','scratch',true);wait(2200,()=>{cls('off','scratch',false);cls('off','book',true)});wait(5000,()=>cls('car','laugh',false))},gap:900},
+{k:'n',t:'Seminggu kemudian, truk pengaspal datang.',fn(){sc(5);cls('car','laugh',false);['off','car','stu'].forEach(i=>show(i,0));$('cap').textContent='Seminggu Kemudian';$('cap').style.opacity=1;wait(3200,()=>$('cap').style.opacity=0);
+mv('tr',900,360,0);mv('tr',-330,360,9);eng(42,.1);wait(3000,()=>{$('sv').classList.add('fixed');['k1','k2','k3'].forEach(i=>cls(i,'sad',true))});wait(9200,()=>eng(40,0))}},
+{k:'n',t:'Anak-anak desa kehilangan kolam pemancingan, tetapi siswa SMK Tunas Karya tidak lagi tiba di sekolah dengan sepatu basah.',fn(){wait(700,()=>{const f=$('stu').querySelector('.fl');f.style.transform='scaleX(1)';cls('stu','norod',true);cls('stu','walk',true);mv('stu',-40,355,0);show('stu',1);mv('stu',700,355,8);wait(8000,()=>cls('stu','walk',false))})}}
+];
+function run(i){if(i>=steps.length){$('sub').style.opacity=0;$('cap').textContent='TAMAT';$('cap').style.opacity=1;running=false;$('b2').disabled=true;return}
+ix=i;const s=steps[i];s.fn&&s.fn();say(s.k,s.t,()=>wait(s.gap||450,()=>run(i+1)))}
+function start(){aud();ac.resume();gen++;paused=false;heldAnims=[];if(window.speechSynthesis)speechSynthesis.cancel();build();$('cap').style.opacity=0;$('sub').style.opacity=0;sc(1);$('ov').style.opacity=0;running=true;$('b1').disabled=true;$('b2').disabled=false;$('b2').textContent='PAUSE';wait(300,()=>run(0))}
+$('b1').onclick=start;$('b3').onclick=()=>{if(window.speechSynthesis)speechSynthesis.cancel();start()};
+$('b2').onclick=()=>{if(!running)return;paused=!paused;$('b2').textContent=paused?'LANJUT':'PAUSE';
+if(paused){heldAnims=document.getAnimations().filter(a=>a.playState==='running');heldAnims.forEach(a=>a.pause());ac.suspend();window.speechSynthesis&&speechSynthesis.pause()}
+else{heldAnims.forEach(a=>a.play());ac.resume();window.speechSynthesis&&speechSynthesis.resume()}};
+build();
+</script></body></html>
